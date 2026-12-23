@@ -1,0 +1,24 @@
+.city .postcard {
+  display: grid;
+  grid-template-columns: 61% 39%;
+  padding: 0;
+  margin: 18px 0 26px;
+}
+.postcard img { width: 100%; height: 100%; object-fit: cover; }
+.postmark { align-self: center; padding: 4cqw 3cqw; }
+.postmark h1 { font-size: 4.95cqw; margin: 12px 0 18px; }
+.postmark small { font-family: Consolas, monospace; font-size: 14px; }
+.postmark p { margin-top: 18px; }
+.postmark a { display: inline-block; margin-top: 3cqw; }
+.next-city { display: flex; align-items: center; gap: 18px; width: fit-content; margin-left: auto; }
+.next-city img, .album img { border-radius: 12px; }
+.next-city strong { margin-top: 4px; font-size: 22px; }
+.diary, .album { margin: 40px auto; }
+.diary { max-width: 65ch; }
+.diary p, .album .collection { margin-top: 18px; }
+@container (max-width: 750px) {
+  .city .postcard { grid-template-columns: 1fr; }
+  .postmark { padding: 26px 22px; }
+  .postmark h1 { font-size: 9cqw; }
+  .postmark a { margin-top: 22px; }
+}

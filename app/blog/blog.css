@@ -1,0 +1,15 @@
+.blog .post-preview { padding: 0; }
+.post-preview img { width: 100%; aspect-ratio: 2.3; object-fit: cover; }
+.preview-copy { padding: clamp(20px, 3cqw, 34px); display: flex; flex-direction: column; flex: 1; }
+.byline { display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; font-size: 13px; color: var(--soft); }
+.post-preview h2 { margin: 20px 0 12px; }
+.post-preview p { font-size: 16px; margin-bottom: 24px; }
+.preview-copy > span { margin-top: auto; color: var(--tone); font-weight: bold; }
+.inside.reader { max-width: 760px; margin: 0 auto; }
+.reader .byline { margin-top: 28px; }
+.reader h1 { font-size: clamp(36px, 5.4cqw, 58px); text-wrap: balance; letter-spacing: -.055em; margin-bottom: 22px; }
+.reader article > img { width: 100%; margin: 32px 0; border-radius: 20px; }
+.reader section { margin-bottom: 32px; }
+.reader section p { margin-top: 12px; line-height: 1.75; font-size: clamp(16px, 1.8cqw, 19px); color: var(--ink); }
+.reader .primary { display: inline-block; line-height: 1.4; }
+.reader .next-project { border-top: 1px solid var(--line); margin-top: 38px; padding: 30px 0; text-align: right; }
